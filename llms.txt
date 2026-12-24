@@ -1,0 +1,24 @@
+# Approximate Degradability Separation
+
+> A three-branch channel admits vanishing environment simulation error while staying a fixed full diamond distance from all exactly degradable channels on the same spaces.
+
+## Scientific routes
+
+- [Question and results](README.md) frames the two limits.
+- [Scientific overview](science/README.md) connects the two proofs.
+- [Definitions](science/model.md) fixes the clock before the shift in the branch list. The error probabilities stay fixed as the input dimension grows.
+- [Simulator](science/recovery.md) derives the three-dimensional optimization, finite uniqueness, phase correction and sharp coefficient. Keep the conjugations in the physical flag.
+- [Logical circuit](science/circuit.md) implements the flag on binary registers and accounts for carries, rotations and precision.
+- [Algebraic criterion](science/criterion.md) treats invertible leading Kraus operators. Commutation of the ratios characterizes exact degradation under strict dominance.
+- [Distance proof](science/distance.md) covers arbitrary Kraus ranks through a common dilation and a determinant winding.
+- [Communication rates](science/communication.md) gives bounds for independent uses. The coding limit precedes the dimension limit.
+
+## Study and replication
+
+- [Milestones](learning/MILESTONES.md) connects background to the two proof obligations.
+- [Watrous bridge](learning/WATROUS_BRIDGE.md) translates the textbook notation and computes an interference example.
+- [Verification](verification/README.md) explains the numerical checks. Run python verification/verify.py with the pinned NumPy dependency.
+- [Related work](references/RELATED_WORK.md) identifies the original question and the limits of earlier comparisons.
+- [Bibliography](references/references.bib) records the sources.
+
+Use the full diamond norm throughout. The lower bound 1/400 concerns distance to the exact set. The coefficient 0.009 multiplies the square of the angle 2π/d in a different optimization. Fixed-size compactness, exact capacity and optimizing the distance constant are distinct questions.

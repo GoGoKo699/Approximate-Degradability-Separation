@@ -22,7 +22,7 @@ Here $`[A,B]=AB-BA`$. If $`K_0^\dagger K_0\gt I/2`$ in the strict positive-defin
 
 ### Necessity
 
-Write the isometry of a putative degrading channel as $`\sum_i |i\rangle\otimes B_i`$, using the environment basis of the Kraus list. Its adjoint takes the matrix unit $`E_{ij}=|i\rangle\langle j|`$ to $`B_i^\dagger B_j`$. Exact simulation on these units, after canceling the invertible outer factors, says
+Write the isometry of a putative degrading channel as $`\sum_i |i\rangle\otimes B_i`$, using the environment basis of the Kraus list. The degrading channel’s adjoint takes the matrix unit $`E_{ij}=|i\rangle\langle j|`$ to $`B_i^\dagger B_j`$. Exact simulation on these units, after canceling the invertible outer factors, says
 
 ```math
  \sum_k A_k^\dagger B_i^\dagger B_j A_k=A_i^\dagger A_j .
@@ -59,7 +59,7 @@ Indeed this is the absolutely convergent inverse series for $`\mathrm{id}+\Psi`$
 
 ## Why both qualifications matter
 
-**A singular weight can hide a commutator.** In dimension three take $`A_1=E_{01}+E_{10}`$, $`A_2=E_{02}+E_{20}`$ and $`K_0=\mathrm{diag}(1/\sqrt3,1/\sqrt2,1/\sqrt2)`$, with $`K_i=A_iK_0`$. The isometry takes the first basis state to the normalized sum of $`|jj\rangle`$ and each other basis state to $`(|0i\rangle+|i0\rangle)/\sqrt2`$. Swapping the outputs fixes the isometry, so the identity degrades this channel. Yet the commutator is $`E_{12}-E_{21}`$. The solution $`Q=E_{00}`$ annihilates it.
+**A singular weight can hide a commutator.** In dimension three take $`A_1=E_{01}+E_{10}`$, $`A_2=E_{02}+E_{20}`$ and $`K_0=\mathrm{diag}(1/\sqrt3,1/\sqrt2,1/\sqrt2)`$, with $`K_i=A_i K_0`$. The isometry takes the first basis state to the normalized sum of $`|jj\rangle`$ and each other basis state to $`(|0i\rangle+|i0\rangle)/\sqrt2`$. Swapping the outputs fixes the isometry, so the identity degrades this channel. Yet the commutator is $`E_{12}-E_{21}`$. The solution $`Q=E_{00}`$ annihilates it.
 
 **Commutation by itself can also be insufficient.** In qubit amplitude damping with probability $`0\lt\gamma\lt 1`$, use $`K_0=\mathrm{diag}(1,\sqrt{1-\gamma})`$ and $`K_1=\sqrt\gamma E_{01}`$. There is only one nontrivial ratio. The first equation fixes $`Q=\mathrm{diag}(1,(1-2\gamma)/(1-\gamma))`$. Positivity fails above one half. Below one half this gives a nonunital degradable channel, an example outside the class of Schur channels in any basis.
 

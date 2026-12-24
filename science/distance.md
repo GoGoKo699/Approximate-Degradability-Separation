@@ -28,7 +28,7 @@ commute. Subtracting $`ZK_0`$ from $`(a/b)K_1`$ before right multiplication by t
  \le \rho=\frac{(\sqrt{18}+1)e}{a-e}\lt 0.292.
 ```
 
-The matrices may be nonnormal. Taking polar unitaries here could lose commutation. For example $`I+E_{12}`$ and $`(1+i)I+E_{12}`$ in one-based two-dimensional notation commute, but their polar factors do not. The next argument works directly with the matrices.
+The matrices may be nonnormal. Taking polar unitaries here could lose commutation. The next argument works directly with the matrices.
 
 ## Winding without a normality assumption
 
