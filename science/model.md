@@ -4,7 +4,7 @@ Imagine noise that occasionally moves a particle one step around a ring or adds 
 
 ## Operational definitions
 
-All spaces are finite. Write $`\mathrm{Ad}_U(\rho)=U\rho U^\dagger`$. An isometry from the input to receiver and environment defines channels $`N`$ and $`N^c`$ by tracing out the other system. The two quantities of interest are
+All spaces are finite. Write $`\mathrm{Ad}_U(\rho)=U\rho U^\dagger`$. An isometry from the input to receiver and environment defines the receiver channel $`N`$ and its complement by tracing out the other system. We denote the complement by a superscript c. The two quantities of interest are
 
 ```math
 \begin{aligned}
@@ -21,7 +21,7 @@ Changing a minimal environment by an isometry preserves the error. In one direct
 
 ## A fixed noise strength
 
-Let $`d\ge 8`$, $`\theta=2\pi/d`$ and $`\omega=e^{i\theta}`$. Indices on the ring are cyclic. Use the ordered list $`W=(I,Z,X)`$ with
+Let $`d\ge 8`$, $`\theta=2\pi/d`$ and $`\omega=\exp(i\theta)`$. Indices on the ring are cyclic. Use the ordered list $`W=(I,Z,X)`$ with
 
 ```math
  Z|j\rangle=\omega^j|j\rangle,\qquad
@@ -52,7 +52,7 @@ For this sequence, with the probabilities held fixed,
 \end{aligned}
 ```
 
-The [recovery proof](recovery.md) reduces the entire optimization to a three-dimensional density matrix. The [distance proof](distance.md) applies a [criterion for exact simulation](criterion.md) to every nearby channel, including channels with more than three Kraus operators. The two estimates disprove a dimension-independent converse with any modulus tending to zero in the question following Proposition A.5 of [Sutter et al.](https://arxiv.org/pdf/1412.0980).
+The [recovery proof](recovery.md) reduces the entire optimization to a three-dimensional density matrix. The [distance proof](distance.md) applies a [criterion for exact simulation](criterion.md) to every nearby channel, including channels with more than three Kraus operators. The two estimates disprove a dimension-independent converse with any modulus tending to zero in the question posed by [Sutter et al.](https://arxiv.org/pdf/1412.0980) after Proposition A.5.
 
 Holding $`d`$ fixed would change the question. Given a sequence with vanishing error in fixed dimensions, choose isometries into a common environment of dimension at most the product of the input and output dimensions. Compactness gives a converging subsequence of isometries and simulators. Its limit is exactly degradable by continuity. A sequence a fixed positive distance from the degradable set could have no such subsequence. The same compactness argument applies uniformly over fixed-size channels, with a modulus that may depend on their sizes.
 

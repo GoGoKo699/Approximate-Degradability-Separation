@@ -42,7 +42,7 @@ A simulator that samples the branch probabilities and outputs a basis label give
 
 [Chapter 3, §§3.3.1–3.3.3](https://cs.uwaterloo.ca/~watrous/TQI/TQI.3.pdf#page=41) explains why a tester may retain a second system. In Example 3.36 the Werner–Holevo channels give orthogonal outputs on a maximally entangled input, even though the unaided test in the example performs poorly.
 
-The book's completely bounded trace norm is our full diamond norm. Theorem 3.51 permits pure joint inputs with an input-sized reference for Hermiticity-preserving maps, including channel differences. A normalized maximally entangled test of a channel with input size $`d`$ gives $`J(\Phi)/d`$. This explains the division by $`d`$ in the [recovery converse](../science/recovery.md#exact-reduction).
+The book's completely bounded trace norm is our full diamond norm. Theorem 3.51 permits pure joint inputs with an input-sized reference for Hermiticity-preserving maps, including channel differences. For input dimension $`d`$, a normalized maximally entangled test gives $`J(\Phi)/d`$. This explains the division by $`d`$ in the [recovery converse](../science/recovery.md#exact-reduction).
 
 A particular test gives a lower bound. The proof also constructs simulators and bounds their error for every test. Agreement of those bounds makes the three-level optimization exact. The tester's reference remains unavailable to the simulator.
 
